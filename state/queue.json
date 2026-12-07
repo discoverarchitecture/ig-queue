@@ -2,8 +2,8 @@
   "version": 1,
   "meta": {
     "notifyIssue": 1,
-    "lastCommentAt": "2026-12-06T16:38:24Z",
-    "lastCommentId": 7460901598,
+    "lastCommentAt": "2026-12-07T00:07:27Z",
+    "lastCommentId": 7467611135,
     "lastPillar": "detail"
   },
   "last": {
@@ -1538,5 +1538,8 @@
       "container": null
     }
   },
-  "pool": []
+  "pool": [
+    "031-site-studio-law-garden-board",
+    "032-site-studio-jurors-first-look"
+  ]
 }
