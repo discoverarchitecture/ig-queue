@@ -2,8 +2,8 @@
   "version": 1,
   "meta": {
     "notifyIssue": 1,
-    "lastCommentAt": "2026-12-10T17:33:46Z",
-    "lastCommentId": 7594708188,
+    "lastCommentAt": "2026-12-10T20:20:56Z",
+    "lastCommentId": 7599264635,
     "lastPillar": "detail"
   },
   "last": {
@@ -1635,5 +1635,7 @@
       "container": null
     }
   },
-  "pool": []
+  "pool": [
+    "031-site-studio-law-garden-board"
+  ]
 }
