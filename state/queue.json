@@ -13,59 +13,6 @@
   },
   "batches": [
     {
-      "id": "2026-10-14",
-      "index": 0,
-      "created": "2026-10-14T12:42:48.087Z",
-      "slots": [
-        {
-          "at": "2026-10-14T13:39:18.929Z",
-          "post": "001-discovering-architecture-online",
-          "note": "launch: owner asked to start posting today"
-        },
-        {
-          "at": "2026-10-15T07:30:00.000Z",
-          "post": "002-architect-tadao-ando"
-        },
-        {
-          "at": "2026-10-15T13:00:00.000Z",
-          "post": "003-list-weirdest-homes"
-        },
-        {
-          "at": "2026-10-15T17:00:00.000Z",
-          "post": "004-detail-fallingwater"
-        },
-        {
-          "at": "2026-10-15T23:00:00.000Z",
-          "post": "005-site-surprise-me"
-        },
-        {
-          "at": "2026-10-16T13:00:00.000Z",
-          "post": "009-site-guess-the-building"
-        },
-        {
-          "at": "2026-10-16T17:00:00.000Z",
-          "post": "006-architect-oscar-niemeyer"
-        },
-        {
-          "at": "2026-10-16T23:00:00.000Z",
-          "post": "007-list-second-lives"
-        },
-        {
-          "at": "2026-10-17T13:00:00.000Z",
-          "post": "008-detail-salk-institute"
-        },
-        {
-          "at": "2026-10-17T17:00:00.000Z",
-          "post": "013-site-filter-by-idea"
-        },
-        {
-          "at": "2026-10-17T23:00:00.000Z",
-          "post": "010-architect-alvar-aalto"
-        }
-      ],
-      "remindedAt": null
-    },
-    {
       "id": "2026-10-17",
       "index": 1,
       "created": "2026-10-17T13:24:25.268Z",
@@ -981,6 +928,50 @@
         }
       ],
       "remindedAt": "2026-12-11T19:02:32.300Z"
+    },
+    {
+      "id": "2026-12-13",
+      "index": 20,
+      "created": "2026-12-13T14:59:11.590Z",
+      "slots": [
+        {
+          "at": "2026-12-14T14:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-14T18:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-15T00:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-15T14:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-15T18:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-16T00:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-16T14:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-16T18:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-17T00:00:00.000Z",
+          "post": null
+        }
+      ],
+      "remindedAt": null
     }
   ],
   "posts": {
