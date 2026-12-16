@@ -13,50 +13,6 @@
   },
   "batches": [
     {
-      "id": "2026-10-17",
-      "index": 1,
-      "created": "2026-10-17T13:24:25.268Z",
-      "slots": [
-        {
-          "at": "2026-10-18T13:00:00.000Z",
-          "post": "011-list-look-up"
-        },
-        {
-          "at": "2026-10-18T17:00:00.000Z",
-          "post": "012-detail-sydney-opera-house"
-        },
-        {
-          "at": "2026-10-18T23:00:00.000Z",
-          "post": null
-        },
-        {
-          "at": "2026-10-19T13:00:00.000Z",
-          "post": null
-        },
-        {
-          "at": "2026-10-19T17:00:00.000Z",
-          "post": null
-        },
-        {
-          "at": "2026-10-19T23:00:00.000Z",
-          "post": null
-        },
-        {
-          "at": "2026-10-20T13:00:00.000Z",
-          "post": "014-talk-heydar-aliyev-center"
-        },
-        {
-          "at": "2026-10-20T17:00:00.000Z",
-          "post": "015-talk-fallingwater"
-        },
-        {
-          "at": "2026-10-20T23:00:00.000Z",
-          "post": "016-talk-pantheon"
-        }
-      ],
-      "remindedAt": null
-    },
-    {
       "id": "2026-10-20",
       "index": 2,
       "created": "2026-10-20T12:50:11.343Z",
@@ -981,6 +937,50 @@
         }
       ],
       "remindedAt": "2026-12-14T12:35:35.431Z"
+    },
+    {
+      "id": "2026-12-16",
+      "index": 21,
+      "created": "2026-12-16T19:37:09.150Z",
+      "slots": [
+        {
+          "at": "2026-12-17T14:00:00.000Z",
+          "post": "032-site-studio-jurors-first-look"
+        },
+        {
+          "at": "2026-12-17T18:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-18T00:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-18T14:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-18T18:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-19T00:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-19T14:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-19T18:00:00.000Z",
+          "post": null
+        },
+        {
+          "at": "2026-12-20T00:00:00.000Z",
+          "post": null
+        }
+      ],
+      "remindedAt": null
     }
   ],
   "posts": {
@@ -1628,12 +1628,12 @@
       "container": null
     },
     "032-site-studio-jurors-first-look": {
-      "status": "pending",
+      "status": "scheduled",
       "hasCover": true,
       "caption": "What does a jury look at before you say a word? 👀\n\nThree quiet questions: Is there one clear idea? Do the drawings prove it? Do the plan, section and views agree?\n\nBoard shown: a student's community centre for the Law Garden vendors, made with Studio FGA and shared with the student's permission.\n\nThe full checklist is a free guide → link in bio (findgreatarchitecture.com/studio)\nWhich question would your project fail first?\n\nfindgreatarchitecture.com — a website built by architects, for architects.\n\n#architecturestudent #architecturejury #architecturedesign #presentationboard #architecture\n\nPhotos: Law Garden community centre – the student's own drawings and models, used with permission",
       "captionSha": "6d33a127f8aea9ef665ded488167890381b37123",
-      "batch": null,
-      "slot": null,
+      "batch": "2026-12-16",
+      "slot": "2026-12-17T14:00:00.000Z",
       "captionOverride": null,
       "decidedAt": null,
       "attempts": 0,
@@ -1641,7 +1641,5 @@
       "container": null
     }
   },
-  "pool": [
-    "032-site-studio-jurors-first-look"
-  ]
+  "pool": []
 }
