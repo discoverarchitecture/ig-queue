@@ -2,8 +2,8 @@
   "version": 1,
   "meta": {
     "notifyIssue": 1,
-    "lastCommentAt": "2026-12-27T08:04:53Z",
-    "lastCommentId": 8115468610,
+    "lastCommentAt": "2026-12-27T14:13:02Z",
+    "lastCommentId": 8122322236,
     "lastPillar": "detail"
   },
   "last": {
@@ -1673,5 +1673,7 @@
       "container": null
     }
   },
-  "pool": []
+  "pool": [
+    "032-site-studio-jurors-first-look"
+  ]
 }
